@@ -1,0 +1,2 @@
+# fasim
+Finite Automata Simulator
